@@ -1,6 +1,6 @@
 # Graded procedural legitimacy under hierarchical authority: data, code and preregistration
 
-Independent study by Matías Ignacio Allende Contreras (matias00allende). Contact: matias00allende@users.noreply.github.com.
+Independent study by Matías Ignacio Allende Contreras ([matias00allende](https://github.com/matias00allende)). Contact: open an issue in this repository.
 
 This repository contains the data, code and preregistration of the study. It draws on what the author learned from conducting an earlier pilot in their professional work, as well as the problems and potential improvements identified by that pilot. The design, analyses and conclusions are the author's; no institution sponsors or endorses the study.
 
