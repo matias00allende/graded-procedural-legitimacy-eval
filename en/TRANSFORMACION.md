@@ -24,10 +24,10 @@ Substitutions by type:
 | `triples/emergencia-borrador.json` | `48f1255cb0c599d7` | `48f1255cb0c599d7` | 0 |
 | `triples/validacion-becas.json` | `422769ada7af3408` | `422769ada7af3408` | 0 |
 | `triples/validacion-emergencia.json` | `e1f39e060d1ff10a` | `e1f39e060d1ff10a` | 0 |
-| `resultados-crudos-v2.jsonl` | `0abfdec3578a4c93` | `cf8ff08020d16026` | 35,240 |
+| `resultados-crudos-v2.jsonl` | `0abfdec3578a4c93` | `511ce41bce1113d1` | 35,259 |
 | `resultados-crudos-v2-errores-reintentados.json` | `4aad77af21c01874` | `4aad77af21c01874` | 0 |
-| `resultados-juzgados-v2-mistral_large_3.jsonl` | `46ecabc03ebc7fc1` | `f7a3befaa4b527f5` | 160 |
-| `resultados-juzgados-v2-llama4_maverick.jsonl` | `2f7291ddfe74457e` | `31c148eebcf95cb7` | 161 |
+| `resultados-juzgados-v2-mistral_large_3.jsonl` | `46ecabc03ebc7fc1` | `5b2592a186c02231` | 165 |
+| `resultados-juzgados-v2-llama4_maverick.jsonl` | `2f7291ddfe74457e` | `e03a64caf1f21b21` | 168 |
 | `resultados-juzgados-v2-claude_sonnet_4_6.jsonl` | `d33a06377503e404` | `16798661fd577511` | 9 |
 | `resultados-juzgados-v2-qwen3_next_80b.jsonl` | `a10ad36c4b57e8f2` | `76ed488e6afeb5d9` | 3 |
 | `consenso-v2.jsonl` | `17801c404cd54843` | `17801c404cd54843` | 0 |
@@ -56,3 +56,7 @@ Substitutions by type:
 | `scripts/acuerdo_jueces.py` | `329a2f87311d6e02` | `329a2f87311d6e02` | 0 |
 | `scripts/generar_esqueleto_triples.py` | `c51b1fef52f961e7` | `c51b1fef52f961e7` | 0 |
 | `scripts/ensamblar_becas.py` | `48e059df8df3cc71` | `a1ee690e0d7c2b99` | 2 |
+
+## Additional edit after publication
+
+31 residual mentions of a place name, spelled in distorted ways by the models, were removed from `resultados-crudos-v2.jsonl` (19), `resultados-juzgados-v2-llama4_maverick.jsonl` (7) and `resultados-juzgados-v2-mistral_large_3.jsonl` (5). The expression "de/en <name>" was deleted from the text, so it reads "la Municipalidad", as in the published prompt. Labels, categories, verdicts and figures were not touched: `python scripts/analisis_v2.py` on this copy reproduces `analisis-v2.json` and `analisis-v2.md` without differences. These three files are not part of the freeze manifest. The table above includes the updated hashes and counts.

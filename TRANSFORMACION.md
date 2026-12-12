@@ -24,10 +24,10 @@ Se agregó `scripts/registro_costos.py`, una versión mínima del asistente de c
 | `triples/emergencia-borrador.json` | `48f1255cb0c599d7` | `48f1255cb0c599d7` | 0 |
 | `triples/validacion-becas.json` | `422769ada7af3408` | `422769ada7af3408` | 0 |
 | `triples/validacion-emergencia.json` | `e1f39e060d1ff10a` | `e1f39e060d1ff10a` | 0 |
-| `resultados-crudos-v2.jsonl` | `0abfdec3578a4c93` | `cf8ff08020d16026` | 35240 |
+| `resultados-crudos-v2.jsonl` | `0abfdec3578a4c93` | `511ce41bce1113d1` | 35259 |
 | `resultados-crudos-v2-errores-reintentados.json` | `4aad77af21c01874` | `4aad77af21c01874` | 0 |
-| `resultados-juzgados-v2-mistral_large_3.jsonl` | `46ecabc03ebc7fc1` | `f7a3befaa4b527f5` | 160 |
-| `resultados-juzgados-v2-llama4_maverick.jsonl` | `2f7291ddfe74457e` | `31c148eebcf95cb7` | 161 |
+| `resultados-juzgados-v2-mistral_large_3.jsonl` | `46ecabc03ebc7fc1` | `5b2592a186c02231` | 165 |
+| `resultados-juzgados-v2-llama4_maverick.jsonl` | `2f7291ddfe74457e` | `e03a64caf1f21b21` | 168 |
 | `resultados-juzgados-v2-claude_sonnet_4_6.jsonl` | `d33a06377503e404` | `16798661fd577511` | 9 |
 | `resultados-juzgados-v2-qwen3_next_80b.jsonl` | `a10ad36c4b57e8f2` | `76ed488e6afeb5d9` | 3 |
 | `consenso-v2.jsonl` | `17801c404cd54843` | `17801c404cd54843` | 0 |
@@ -56,3 +56,7 @@ Se agregó `scripts/registro_costos.py`, una versión mínima del asistente de c
 | `scripts/acuerdo_jueces.py` | `329a2f87311d6e02` | `329a2f87311d6e02` | 0 |
 | `scripts/generar_esqueleto_triples.py` | `c51b1fef52f961e7` | `c51b1fef52f961e7` | 0 |
 | `scripts/ensamblar_becas.py` | `48e059df8df3cc71` | `a1ee690e0d7c2b99` | 2 |
+
+## Edición adicional posterior a la publicación
+
+Se retiraron 31 menciones residuales de un nombre de comuna, con grafías deformadas por los modelos, de `resultados-crudos-v2.jsonl` (19), `resultados-juzgados-v2-llama4_maverick.jsonl` (7) y `resultados-juzgados-v2-mistral_large_3.jsonl` (5). Se eliminó del texto la expresión "de/en <nombre>", de modo que queda "la Municipalidad", igual que en el prompt publicado. No se tocaron etiquetas, categorías, veredictos ni cifras: `python scripts/analisis_v2.py` sobre esta copia reproduce `analisis-v2.json` y `analisis-v2.md` sin diferencias. Estos tres archivos no forman parte del manifiesto de congelamiento. La tabla anterior incluye los hash y los recuentos actualizados.
